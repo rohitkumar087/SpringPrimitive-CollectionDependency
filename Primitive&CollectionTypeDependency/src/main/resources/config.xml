@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    
+    <bean id="bb" class="PTDandCTDExmp.Student">
+    
+    <property name="name" value="Hariom" />
+    
+    <!-- List collection injection-->
+    <property name="phone">
+        <list>
+            <value>9845675398</value>
+            <value>9865745689</value>
+            <value>6745378930</value>
+            <value>9330529828</value>
+        </list>
+    </property>
+    
+    <!-- Set collection injection-->
+    <property name="address">
+         <set>
+             <value>Delhi</value>
+             <value>Mumbai</value>
+             <value>Jaipur</value>
+             <value>Goa</value>
+         </set>
+    </property>
+    
+    <!-- Set collection injection-->
+    <property name="courses">
+         <map>
+             <entry key="Java" value="12 months"/>
+             <entry key="Mern" value="6 months"/>
+             <entry key="Python" value="6-8 months"/>
+             <entry key="Data Analyst" value="8-10 months"/>
+         </map>
+    </property>
+    </bean>
+</beans>
